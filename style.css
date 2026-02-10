@@ -1,0 +1,334 @@
+body {
+  background-color: #bc7bf9;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+/* Header styling starts here */
+
+.header {
+  background-color: #fff;
+  padding-left: 120px;
+  padding-right: 120px;
+}
+
+.navigation,
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.menu-item {
+  margin: 0 15px;
+}
+
+.nav-links {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.nav-links:hover {
+  color: #38bfc3;
+}
+
+.search-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #c6c628;
+  color: black;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.search-btn:hover {
+  background: #0f5395;
+  transform: scale(1.05);
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Hero styling starts here */
+
+.hero {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(https://refactory.academy/wp-content/uploads/2025/08/Safeguarding-Training-190.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  min-height: 600px;
+}
+
+.hero-title {
+  color: #fff;
+  font-size: 48px;
+  font: bold;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.66);
+}
+
+.hero-sub-title {
+  color: #fff;
+  font-size: 28px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.66);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.partner-btn {
+  background-color: #6b2d8f;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.partner-btn:hover {
+  background-color: #ffffff;
+}
+
+.explore-btn,
+.ra-content-btn,
+.courses-foundational-btn,
+.courses-apprenticeship-btn,
+.courses-advanced-btn,
+.tenx-content-btn {
+  background-color: #c6c628;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.explore-btn:hover,
+.ra-content-btn:hover,
+.courses-foundational-btn:hover,
+.courses-apprenticeship-btn:hover,
+.courses-advanced-btn:hover,
+.tenx-content-btn:hover {
+  background-color: #ffffff;
+}
+
+.hire-btn {
+  background-color: #fff;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.hire-btn:hover {
+  background-color: #002a64;
+}
+
+.button-link {
+  text-decoration: none;
+  color: #fff;
+}
+
+.button-link:hover {
+  color: #6b2d8f;
+}
+
+.hire-button-link {
+  text-decoration: none;
+  color: #573554;
+}
+
+.hire-button-link:hover {
+  color: #ffffff;
+}
+
+/* Refactory Academy Section starts here */
+
+.ra-section,
+.tenx-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  place-items: center;
+  background-color: #f5f5f5;
+  padding: 60px 120px;
+}
+
+.ra-content-title,
+.courses-div-title {
+  color: #6b2d8f;
+  font-size: 32px;
+  line-height: 0;
+}
+
+.ra-content-subtitle,
+.courses-div-subtitle {
+  color: #00bfa5;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 0;
+}
+
+.ra-content-paragraph {
+  color: #363636;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+/* Explore Featured Courses Section Styling starts here */
+
+.courses-section {
+  background-color: #fff;
+  padding: 60px 120px;
+}
+
+.courses-div-headings {
+  text-align: center;
+}
+
+.courses-div-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.courses-foundational,
+.courses-apprenticeship,
+.courses-advanced {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.courses-foundational img,
+.courses-apprenticeship img,
+.courses-advanced img {
+  display: block;
+  height: 200px;
+  max-height: 200px !important;
+  width: 100%;
+  object-fit: cover;
+}
+
+.courses-foundational-title,
+.courses-apprenticeship-title,
+.courses-advanced-title {
+  color: #663367;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 0;
+}
+
+/* Footer section styling starts here*/
+
+.footer {
+  background-image: linear-gradient(45deg, #2c1a4d, #6b2d8f);
+  padding: 60px 120px;
+}
+
+#about-refactory-column {
+  padding-right: 20px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+#footer-about-description {
+  color: white;
+}
+
+#footer-socials a {
+  padding: 5px;
+  font-size: 16px;
+  width: 16px;
+  text-align: center;
+  text-decoration: none;
+  margin: 0 5px;
+  border-radius: 100%;
+  display: inline-block;
+  color: white;
+}
+
+#footer-socials a:hover {
+  opacity: 0.7;
+}
+
+.fa-facebook {
+  background: #3b5998;
+}
+.fa-twitter {
+  background: #55acee;
+}
+.fa-instagram {
+  background: #e4405f;
+}
+.fa-linkedin {
+  background: #007bb5;
+}
+.fa-youtube {
+  background: red;
+}
+
+#resources-title,
+#get-in-touch-title,
+#visit-us-title {
+  color: #00bfa5;
+  font-size: 20px;
+}
+
+.get-in-touch-menu {
+  align-items: left;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.footer-nav-links {
+  text-decoration: none;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.footer-nav-links:hover {
+  color: #38bfc3;
+}
+
+#copyright-section {
+  text-align: center;
+}
+
+#refactory-address,
+#copyright-text {
+  color: #ffffff;
+}
+
+#location-link {
+  color: #00bfa5;
+  text-decoration: none;
+  font-weight: bold;
+}
